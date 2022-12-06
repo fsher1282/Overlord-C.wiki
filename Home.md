@@ -13,3 +13,5 @@ AWS Fargate is a serverless, pay-as-you-go compute engine that lets you focus on
 
 Elastic Container Registry (ECR) is a fully managed Docker container registry that makes it easy to store, share, and deploy container images.
 
+Docker container image is a lightweight, standalone, executable package of software that includes everything needed to run an application
+
