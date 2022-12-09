@@ -10,11 +10,11 @@ Welcome to the Overlord-C Design!
 * In our case it receives data from our MongoDb Trigger, we preprocess the data and then use Boto3 to submit a Batch Job to AWS Batch
 
 **AWS Batch** 
-*Lets developers, scientists, and engineers efficiently run hundreds of thousands of batch and ML computing jobs while optimizing compute resources
-*This is where our scripts will run
+* Lets developers, scientists, and engineers efficiently run hundreds of thousands of batch and ML computing jobs while optimizing compute resources
+* This is where our scripts will run
 
 **AWS Fargate** 
-*A serverless, pay-as-you-go compute engine that lets you focus on building applications without managing servers
+* A serverless, pay-as-you-go compute engine that lets you focus on building applications without managing servers
 
 Elastic Container Registry (ECR) is a fully managed Docker container registry that makes it easy to store, share, and deploy container images.
 
