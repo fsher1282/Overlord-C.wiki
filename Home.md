@@ -13,10 +13,16 @@ Welcome to the Overlord-C Design!
 * Lets developers, scientists, and engineers efficiently run hundreds of thousands of batch and ML computing jobs while optimizing compute resources
 * This is where our scripts will run
 
+**Docker container** 
+* Is a lightweight, standalone, executable package of software that includes everything needed to run an application
+
+**Elastic Container Registry (ECR)** 
+* A fully managed Docker container registry that makes it easy to store, share, and deploy container images.
+
 **AWS Fargate** 
 * A serverless, pay-as-you-go compute engine that lets you focus on building applications without managing servers
 
-Elastic Container Registry (ECR) is a fully managed Docker container registry that makes it easy to store, share, and deploy container images.
 
-Docker container image is a lightweight, standalone, executable package of software that includes everything needed to run an application
+
+
 
