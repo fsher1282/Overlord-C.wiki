@@ -8,7 +8,7 @@ Welcome to the Overlord-C Design!
 **Docker container** 
 * Is a lightweight, standalone, executable package of software that includes everything needed to run an application
 
-# MongoDb 
+# MongoDB
 * A document-oriented NoSQL database used for high-volume data storage. Instead of using tables and rows as in the traditional databases
 * Cost of Server per hour $0.18 
 
