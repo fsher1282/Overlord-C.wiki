@@ -9,7 +9,9 @@ Welcome to the Overlord-C Design!
 * Is a lightweight, standalone, executable package of software that includes everything needed to run an application
 
 # MongoDb 
-*  A document-oriented NoSQL database used for high-volume data storage. Instead of using tables and rows as in the traditional databases
+* A document-oriented NoSQL database used for high-volume data storage. Instead of using tables and rows as in the traditional databases
+* Cost of Server per hour $0.18 
+* Cost of AWS Peering per hour $0.05
 
 **MongoDB Trigger**
 * A feature that allows us to run server-side logic after the occurrence of a particular event such as an Insertion, Deletion, or Update
