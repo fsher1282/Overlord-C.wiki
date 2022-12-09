@@ -18,10 +18,12 @@ Welcome to the Overlord-C Design!
 
 **Elastic Container Registry (ECR)** 
 * A fully managed Docker container registry that makes it easy to store, share, and deploy container images.
+* This is where our Docker image will be contained
+* ECR also allows versioning of images in case of regressions to earlier builds are necessary
 
 **AWS Fargate** 
 * A serverless, pay-as-you-go compute engine that lets you focus on building applications without managing servers
-
+* In AWS Batch this the configuration that will run the Docker image
 
 
 
