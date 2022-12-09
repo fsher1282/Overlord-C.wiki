@@ -11,11 +11,14 @@ Welcome to the Overlord-C Design!
 # MongoDb 
 * A document-oriented NoSQL database used for high-volume data storage. Instead of using tables and rows as in the traditional databases
 * Cost of Server per hour $0.18 
-* Cost of AWS Peering per hour $0.05
 
 **MongoDB Trigger**
 * A feature that allows us to run server-side logic after the occurrence of a particular event such as an Insertion, Deletion, or Update
 * This feature allows us to send unprocessed data to our AWS environment.
+
+**MongoDB VPC Peering**
+* Enables you to connect VPC networks so that workloads in different VPC networks can communicate internally
+* Cost of AWS Peering per hour $0.05
 
 # AWS Components
 **AWS Lambda**  
