@@ -7,7 +7,7 @@ Welcome to the Overlord-C Design!
 # Components
 **AWS Lambda**  
 * Event-driven, serverless computing platform provided by Amazon as a part of Amazon Web Services. It is a computing service that runs code in response to events and automatically manages the computing resources required by that code.
-* In our case it receives data from our MongoDb Trigger, we preprocess the data and then use Boto3 to submit a Batch Job to AWS Batch
+* In our case it receives data from our MongoDb Trigger, we preprocess the data and then use Boto3 to submit a Batch Job to AWS Batch with specified parameters
 
 **AWS Batch** 
 * Lets developers, scientists, and engineers efficiently run hundreds of thousands of batch and ML computing jobs while optimizing compute resources
@@ -23,7 +23,7 @@ Welcome to the Overlord-C Design!
 
 **AWS Fargate** 
 * A serverless, pay-as-you-go compute engine that lets you focus on building applications without managing servers
-* In AWS Batch this the configuration that will run the Docker image
+* In AWS Batch this is the configuration setting that will run the Docker image
 
 
 
