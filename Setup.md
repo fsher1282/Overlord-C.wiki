@@ -37,8 +37,13 @@
 
 ### AWS Lambda
 * Create Lambda Function
-* Open Lambda go to add Trigger 
+* Add a Trigger
+
+![image](https://user-images.githubusercontent.com/42785665/215009950-db114863-aee5-4f86-8534-7fce5c2c01bd.png)
+ 
 * Select MongoDB
+
+![image](https://user-images.githubusercontent.com/42785665/215010126-e1cbe952-fe62-4387-918e-cfd9fb300981.png)
 
 * Create another function in Boto3 that will start Batch Job
 
