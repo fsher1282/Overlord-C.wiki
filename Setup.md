@@ -30,10 +30,10 @@
 ![image](https://user-images.githubusercontent.com/42785665/215008358-a9f025cc-4cd1-4893-8c7b-83dc67864c7f.png)
 
 ### AWS Batch
-- Navigate to AWS Batch and go through Setup Wizard
-- Set Computer Environment on Network with Peering Connection to MongoDB
-- https://docs.aws.amazon.com/batch/latest/userguide/Batch_GetStarted.html
-	
+*  Navigate to AWS Batch and go through Setup Wizard
+* Set Computer Environment on Network with Peering Connection to MongoDB
+* Official Doc: https://docs.aws.amazon.com/batch/latest/userguide/Batch_GetStarted.html
+* YT Tutorial: https://www.youtube.com/watch?v=EoC46x0jAas&t=603s
 
 ### AWS Lambda
 * Create Lambda Function
