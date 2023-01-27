@@ -1,0 +1,48 @@
+# Database Setup
+## Host MongoDB in AWS
+*    Create M10 or higher DB
+* 	Navigate to Network Access -> Peering
+* 	Add Peering Connection -> Follow Instructions 
+* 	Select “Add this CIDR block to my IP Whitelist”
+* 	https://docs.aws.amazon.com/vpc/latest/peering/what-is-vpc-peering.html
+
+
+## Create trigger with MongoDB
+* Select which cluster Name, DB name and Collection Name
+* 	Operation Type (Insertion/Update)
+* 	Select EventBridge and fill in AWS info
+
+# AWS Setup
+## Create Batch Job
+### Docker Image 
+* Have Docker Project contain 2 environmental overrides
+* Environmental Overrides will be used to provide MongoDB Credentials
+     
+![image](https://user-images.githubusercontent.com/42785665/215006736-e53f825a-454e-4e34-a9c4-f95f7413aa99.png)
+
+### Elastic Container Registry
+- Create Repository for DockerFile
+
+![image](https://user-images.githubusercontent.com/42785665/215008410-042b0df8-fc40-4470-8362-879509e1ff34.png)
+
+- Upload docker file to AWS Elastic Container Repository by viewing push Commands
+
+![image](https://user-images.githubusercontent.com/42785665/215008358-a9f025cc-4cd1-4893-8c7b-83dc67864c7f.png)
+
+### AWS Batch
+- Navigate to AWS Batch and go through Setup Wizard
+- Set Computer Environment on Network with Peering Connection to MongoDB
+- https://docs.aws.amazon.com/batch/latest/userguide/Batch_GetStarted.html
+	
+
+### AWS Lambda
+* Create Lambda Function
+* Open Lambda go to add Trigger 
+* Select MongoDB
+
+* Create another function in Boto3 that will start Batch Job
+
+
+### AWS Secrets Manager
+- YT Tutorial Here: [AWS Lambda and Secrets Manager Tutorial in Python](https://www.youtube.com/watch?v=pt9nAS4PVBI)
+- Store MongoDB Credentials here in section 'Other Type of Secret’
