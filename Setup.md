@@ -6,7 +6,8 @@
 *    In the left navigation pane, choose "Network Access"
 *    Click the "VPC Peering" button
 *    Select the VPC that you want to peer with Atlas and follow the prompts to create the peering connection
-*    Update the route tables for the VPCs:
+   
+## Update the route tables for the VPCs:
 *    Open the AWS Management Console for your VPC at https://console.aws.amazon.com/vpc/
 *    In the navigation pane, choose "Route Tables"
 *    Select the main route table for the VPC containing your MongoDB
@@ -24,13 +25,13 @@ After following these steps, your VPC should be able to connect to your MongoDB 
 * 	https://docs.aws.amazon.com/vpc/latest/peering/what-is-vpc-peering.html
 
 
-## Create trigger with MongoDB
-* Select which cluster Name, DB name and Collection Name
+## Create a trigger with MongoDB
+* Select which cluster Name, DB name, and Collection Name
 * 	Operation Type (Insertion/Update)
 * 	Select EventBridge and fill in AWS info
 
 # AWS Setup
-## Create Batch Job
+## Create a Batch Job
 ### Docker Image 
 * Have Docker Project contain 2 environmental overrides
 * Environmental Overrides will be used to provide MongoDB Credentials
@@ -38,7 +39,7 @@ After following these steps, your VPC should be able to connect to your MongoDB 
 ![image](https://user-images.githubusercontent.com/42785665/215006736-e53f825a-454e-4e34-a9c4-f95f7413aa99.png)
 
 ### Elastic Container Registry
-- Create Repository for DockerFile
+- Create a Repository for DockerFile
 
 ![image](https://user-images.githubusercontent.com/42785665/215008410-042b0df8-fc40-4470-8362-879509e1ff34.png)
 
@@ -67,4 +68,4 @@ After following these steps, your VPC should be able to connect to your MongoDB 
 
 ### AWS Secrets Manager
 - YT Tutorial Here: [AWS Lambda and Secrets Manager Tutorial in Python](https://www.youtube.com/watch?v=pt9nAS4PVBI)
-- Store MongoDB Credentials here in section 'Other Type of Secret’
+- Store MongoDB Credentials here in the section 'Other Type of Secret’
