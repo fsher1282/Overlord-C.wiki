@@ -1,9 +1,26 @@
-# Database Setup
+# Database Network Setup
 ## Host MongoDB in AWS
 *    Create M10 or higher DB
-* 	Navigate to Network Access -> Peering
-* 	Add Peering Connection -> Follow Instructions 
-* 	Select “Add this CIDR block to my IP Whitelist”
+*    Create a VPC peering connection:
+*    Open the MongoDB Atlas console at https://cloud.mongodb.com/
+*    In the left navigation pane, choose "Network Access"
+*    Click the "VPC Peering" button
+*    Select the VPC that you want to peer with Atlas and follow the prompts to create the peering connection
+*    Update the route tables for the VPCs:
+*    Open the AWS Management Console for your VPC at https://console.aws.amazon.com/vpc/
+*    In the navigation pane, choose "Route Tables"
+*    Select the main route table for the VPC containing your MongoDB
+*    Choose "Edit routes"
+*    Choose "Add another route"
+*    In the "Destination" field, enter the CIDR block of the Atlas VPC
+*    In the "Target" field, select the peering connection that you created in step 1
+*    Configure security groups:
+*    In the MongoDB Atlas console, navigate to the "Network Access" menu
+*    Select the VPC Peering connection you created
+*    Select the security group for the MongoDB instance to allow inbound traffic from the security group for the VPC
+*    Edit the security group for the VPC to allow outbound traffic to the security group for the MongoDB instance
+
+After following these steps, your VPC should be able to connect to your MongoDB through the VPC peering connection.*
 * 	https://docs.aws.amazon.com/vpc/latest/peering/what-is-vpc-peering.html
 
 
