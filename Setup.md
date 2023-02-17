@@ -1,4 +1,6 @@
 # Database Network Setup
+
+
 ## Host MongoDB in AWS
 *    Create M10 or higher DB
 *    Create a VPC peering connection:
@@ -6,7 +8,9 @@
 *    In the left navigation pane, choose "Network Access"
 *    Click the "VPC Peering" button
 *    Select the VPC that you want to peer with Atlas and follow the prompts to create the peering connection
-   
+
+- Amazon Web Services (AWS) Virtual Private Cloud (VPC) peering is a service that allows two VPCs to communicate with each other over a private network connection. VPC peering is commonly used to connect resources within a single region, or across different regions, in a secure and private manner.
+
 ## Update the route tables for the VPCs:
 *    Open the AWS Management Console for your VPC at https://console.aws.amazon.com/vpc/
 *    In the navigation pane, choose "Route Tables"
