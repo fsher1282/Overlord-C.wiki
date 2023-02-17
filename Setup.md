@@ -43,11 +43,13 @@ After following these steps, your VPC should be able to connect to your MongoDB 
 
 - AWS ECR can also be used in conjunction with AWS Batch to manage the lifecycle of your container images. For example, you can use ECR to store and version your container images, and you can set up lifecycle policies to automatically clean up old or unused images. This can help you optimize your storage costs and ensure that you are using the latest and most secure versions of your container images for your batch jobs.
 
-- Create a Repository for DockerFile
+**_Setup_**
+
+1.  Create a Repository for DockerFile
 
 ![image](https://user-images.githubusercontent.com/42785665/215008410-042b0df8-fc40-4470-8362-879509e1ff34.png)
 
-- Upload docker file to AWS Elastic Container Repository by viewing push Commands
+2.  Upload docker file to AWS Elastic Container Repository by viewing push Commands
 
 ![image](https://user-images.githubusercontent.com/42785665/215008358-a9f025cc-4cd1-4893-8c7b-83dc67864c7f.png)
 
