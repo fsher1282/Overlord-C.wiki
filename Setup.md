@@ -96,5 +96,10 @@ After following these steps, your VPC should be able to connect to your MongoDB 
 
 
 ### AWS Secrets Manager
+- AWS Secrets Manager is a fully-managed service provided by Amazon Web Services (AWS) that allows you to easily and securely store, manage, and retrieve secrets such as database credentials, API keys, and other sensitive information. AWS Lambda is a compute service provided by AWS that allows you to run code in response to events and automatically manages the compute resources for you.
+
+- You can use AWS Secrets Manager to store sensitive information that your Lambda functions need to access, such as database credentials. Then, when your Lambda function is triggered, it can use the AWS SDK to retrieve the secrets from Secrets Manager and use them to perform its tasks.
+
+
 - YT Tutorial Here: [AWS Lambda and Secrets Manager Tutorial in Python](https://www.youtube.com/watch?v=pt9nAS4PVBI)
 - Store MongoDB Credentials here in the section 'Other Type of Secret’
