@@ -48,11 +48,21 @@ After following these steps, your VPC should be able to connect to your MongoDB 
 ![image](https://user-images.githubusercontent.com/42785665/215008358-a9f025cc-4cd1-4893-8c7b-83dc67864c7f.png)
 
 ### AWS Batch
-* Create a Compute Environment: Create a Compute Environment that defines the type of compute resources (e.g., instance types, vCPUs, memory, etc.) that you want to use to run your batch job. In the Networking section Set Computer Environment on Network with Peering Connection to MongoDB
+* Create a Compute Environment: Create a Compute Environment that defines the type of compute resources (e.g., instance types, vCPUs, memory, etc.) that you want to use to run your batch job. 
+
+* > In the Instance Configuration select the desired Provisioning Model and the amount of vCPU's
+![image](https://user-images.githubusercontent.com/42785665/219682945-c7fdd93e-5f25-4dd7-8de7-06e311a48af8.png)
+
+
+* > In the Networking section Set Computer Environment on to the Network ID with Peering Connection to MongoDB (The VPC that we configured in Database Network Setup)
+
 
 * Create a Job Queue: Create a Job Queue to manage the jobs that you submit to Batch. You can configure the queue to prioritize jobs, manage job dependencies, and set a maximum number of concurrent jobs.
+![image](https://user-images.githubusercontent.com/42785665/219683863-27784faa-35d9-4678-b5bf-d5e4898ee4ee.png)
+
 
 * Create a Job Definition: Create a Job Definition that specifies the Docker image that you want to use to run your job, as well as any other job parameters (e.g., environment variables, command arguments, etc.) that are required.
+* > Get ECR repository 
 
 * Submit a Job: Submit a job to the Job Queue using the Job Definition that you created in step 4. The job will be assigned to an available compute resource in the Compute Environment and will run until completion.
 
