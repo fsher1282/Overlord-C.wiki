@@ -39,9 +39,9 @@ After following these steps, your VPC should be able to connect to your MongoDB 
 ![image](https://user-images.githubusercontent.com/42785665/215006736-e53f825a-454e-4e34-a9c4-f95f7413aa99.png)
 
 ### Elastic Container Registry
-## AWS ECR can be used as a source of container images that are used to execute batch jobs. When you define a job in AWS Batch, you can specify the container image to use for the job, and you can choose to use a container image that is stored in an ECR repository. By using ECR to store your container images, you can benefit from the built-in security and compliance features provided by ECR, and you can easily share your container images across different AWS services and accounts.
+- AWS ECR can be used as a source of container images that are used to execute batch jobs. When you define a job in AWS Batch, you can specify the container image to use for the job, and you can choose to use a container image that is stored in an ECR repository. By using ECR to store your container images, you can benefit from the built-in security and compliance features provided by ECR, and you can easily share your container images across different AWS services and accounts.
 
-## AWS ECR can also be used in conjunction with AWS Batch to manage the lifecycle of your container images. For example, you can use ECR to store and version your container images, and you can set up lifecycle policies to automatically clean up old or unused images. This can help you optimize your storage costs and ensure that you are using the latest and most secure versions of your container images for your batch jobs.
+- AWS ECR can also be used in conjunction with AWS Batch to manage the lifecycle of your container images. For example, you can use ECR to store and version your container images, and you can set up lifecycle policies to automatically clean up old or unused images. This can help you optimize your storage costs and ensure that you are using the latest and most secure versions of your container images for your batch jobs.
 
 - Create a Repository for DockerFile
 
