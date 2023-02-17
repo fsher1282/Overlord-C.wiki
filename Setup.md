@@ -79,6 +79,10 @@ After following these steps, your VPC should be able to connect to your MongoDB 
 * YT Tutorial: https://www.youtube.com/watch?v=EoC46x0jAas&t=603s
 
 ### AWS Lambda
+- AWS Lambda is a compute service provided by Amazon Web Services (AWS) that allows you to run code in response to events and automatically manages the compute resources for you. 
+
+- By using AWS Lambda to automate the process of submitting batch jobs, you can create a more streamlined and efficient workflow for your data processing pipeline. Additionally, by leveraging AWS Lambda's event-driven architecture, you can create a highly scalable and responsive system that can handle a high volume of events and process them in near-real-time.
+
 * Create Lambda Function
 * Add a Trigger
 
