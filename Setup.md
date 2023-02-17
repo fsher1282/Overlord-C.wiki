@@ -54,7 +54,10 @@ After following these steps, your VPC should be able to connect to your MongoDB 
 ![image](https://user-images.githubusercontent.com/42785665/215008358-a9f025cc-4cd1-4893-8c7b-83dc67864c7f.png)
 
 ### AWS Batch
-* Create a Compute Environment: Create a Compute Environment that defines the type of compute resources (e.g., instance types, vCPUs, memory, etc.) that you want to use to run your batch job. 
+- The purpose of AWS Batch is to provide an easy-to-use and scalable way to run batch computing workloads in the cloud. It provides a fully-managed environment for running batch jobs, and it allows you to easily schedule and manage your batch jobs without having to worry about the underlying infrastructure. With AWS Batch, you can focus on your batch computing workloads and leave the management of the compute resources to AWS.
+
+**_Setup_**
+1.  Create a Compute Environment: Create a Compute Environment that defines the type of compute resources (e.g., instance types, vCPUs, memory, etc.) that you want to use to run your batch job. 
 
 * > In the Instance Configuration select the desired Provisioning Model and the amount of vCPU's
 ![image](https://user-images.githubusercontent.com/42785665/219682945-c7fdd93e-5f25-4dd7-8de7-06e311a48af8.png)
@@ -63,18 +66,18 @@ After following these steps, your VPC should be able to connect to your MongoDB 
 * > In the Networking section Set Computer Environment on to the Network ID with Peering Connection to MongoDB (The VPC that we configured in Database Network Setup)
 
 
-* Create a Job Queue: Create a Job Queue to manage the jobs that you submit to Batch. You can configure the queue to prioritize jobs, manage job dependencies, and set a maximum number of concurrent jobs.
+2. Create a Job Queue: Create a Job Queue to manage the jobs that you submit to Batch. You can configure the queue to prioritize jobs, manage job dependencies, and set a maximum number of concurrent jobs.
 ![image](https://user-images.githubusercontent.com/42785665/219683863-27784faa-35d9-4678-b5bf-d5e4898ee4ee.png)
 
 
-* Create a Job Definition: Create a Job Definition that specifies the Docker image that you want to use to run your job, as well as any other job parameters (e.g., environment variables, command arguments, etc.) that are required.
+3. Create a Job Definition: Create a Job Definition that specifies the Docker image that you want to use to run your job, as well as any other job parameters (e.g., environment variables, command arguments, etc.) that are required.
 * > For AWS Batch to run the desired Docker Image Navigate to ECR Repositories and copy URI into Image section 
 ![image](https://user-images.githubusercontent.com/42785665/219687171-bd1577da-2ac4-4438-b409-cae93e71e890.png)
  
 
-* Submit a Job: Submit a job to the Job Queue using the Job Definition that you created in step 4. The job will be assigned to an available compute resource in the Compute Environment and will run until completion.
+4. Submit a Job: Submit a job to the Job Queue using the Job Definition that you created in step 4. The job will be assigned to an available compute resource in the Compute Environment and will run until completion.
 
-* Monitor and Manage Jobs: Monitor the status of your jobs using the AWS Batch console or command line tools. You can also cancel or delete jobs as needed.
+5. Monitor and Manage Jobs: Monitor the status of your jobs using the AWS Batch console or command line tools. You can also cancel or delete jobs as needed.
 
 
 * Official Doc: https://docs.aws.amazon.com/batch/latest/userguide/Batch_GetStarted.html
@@ -85,8 +88,9 @@ After following these steps, your VPC should be able to connect to your MongoDB 
 
 - By using AWS Lambda to automate the process of submitting batch jobs, you can create a more streamlined and efficient workflow for your data processing pipeline. Additionally, by leveraging AWS Lambda's event-driven architecture, you can create a highly scalable and responsive system that can handle a high volume of events and process them in near-real-time.
 
-* Create Lambda Function
-* Add a Trigger
+**_Setup_**
+1. Create Lambda Function and use Boto3 to have it launch a AWS Batch
+2. Add a Trigger
 
 ![image](https://user-images.githubusercontent.com/42785665/215009950-db114863-aee5-4f86-8534-7fce5c2c01bd.png)
  
