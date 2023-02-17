@@ -15,7 +15,7 @@
 *    Choose "Add another route"
 *    In the "Destination" field, enter the CIDR block of the Atlas VPC
 *    In the "Target" field, select the peering connection that you created in step 1
-*    Configure security groups:
+## Configure security groups:
 *    In the MongoDB Atlas console, navigate to the "Network Access" menu
 *    Select the VPC Peering connection you created
 *    Select the security group for the MongoDB instance to allow inbound traffic from the security group for the VPC
