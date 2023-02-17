@@ -2,17 +2,17 @@
 
 def lambdaFunction(event):
     # Read secrets from secrets.txt file
-    with open('secrets.txt', 'r') as f:
+    with open("secrets.txt", "r") as f:
         secrets = f.readlines()
         username = secrets[0].strip()
         password = secrets[1].strip()
 
     # Define Docker run command with environmental overrides
     docker_command = [
-        'docker', 'run',
-        '-e', f'USERNAME={username}',
-        '-e', f'PASSWORD={password}',
-        'my-docker-image'
+        "docker", "run",
+        "-e", f"USERNAME={username}",
+        "-e", f"PASSWORD={password}",
+        "my-docker-image"
     ]
 
     # Run Docker container
