@@ -62,7 +62,9 @@ After following these steps, your VPC should be able to connect to your MongoDB 
 
 
 * Create a Job Definition: Create a Job Definition that specifies the Docker image that you want to use to run your job, as well as any other job parameters (e.g., environment variables, command arguments, etc.) that are required.
-* > Get ECR repository 
+* > For AWS Batch to run the desired Docker Image Navigate to ECR Repositories and copy URI into Image section 
+![image](https://user-images.githubusercontent.com/42785665/219687171-bd1577da-2ac4-4438-b409-cae93e71e890.png)
+ 
 
 * Submit a Job: Submit a job to the Job Queue using the Job Definition that you created in step 4. The job will be assigned to an available compute resource in the Compute Environment and will run until completion.
 
