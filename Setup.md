@@ -96,39 +96,6 @@ Link: https://docs.aws.amazon.com/batch/latest/userguide/Batch_GetStarted.html
 
 **_Setup_**
 1. Create Lambda Function and use Boto3 to have it launch a AWS Batch
-> * Example Code below
-`import boto3
-
-# Set up a client for the AWS Batch service
-batch_client = boto3.client('batch')
-
-# Set the job queue and job definition to use
-job_queue = 'my-job-queue'
-job_definition = 'my-job-definition'
-
-# Set the job name and job ID
-job_name = 'my-job'
-job_id = 'my-job-id'
-
-# Set the command to run in the job
-command = ['echo', 'Hello, world!']
-
-# Define the job overrides
-job_overrides = {
-    'jobName': job_name,
-    'jobQueue': job_queue,
-    'jobDefinition': job_definition,
-    'containerOverrides': {
-        'command': command,
-    },
-}
-
-# Submit the job to AWS Batch
-response = batch_client.submit_job(jobName=job_name, jobId=job_id, jobQueue=job_queue, jobDefinition=job_definition, containerOverrides=job_overrides)
-
-# Print the response from AWS Batch
-print(response)
-`
 2. Add a Trigger
 
 ![image](https://user-images.githubusercontent.com/42785665/215009950-db114863-aee5-4f86-8534-7fce5c2c01bd.png)
