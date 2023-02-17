@@ -43,6 +43,8 @@ After following these steps, your VPC should be able to connect to your MongoDB 
 
 - AWS ECR can also be used in conjunction with AWS Batch to manage the lifecycle of your container images. For example, you can use ECR to store and version your container images, and you can set up lifecycle policies to automatically clean up old or unused images. This can help you optimize your storage costs and ensure that you are using the latest and most secure versions of your container images for your batch jobs.
 
+- Link: https://aws.amazon.com/ecr/getting-started/
+
 **_Setup_**
 
 1.  Create a Repository for DockerFile
@@ -55,6 +57,8 @@ After following these steps, your VPC should be able to connect to your MongoDB 
 
 ### AWS Batch
 - The purpose of AWS Batch is to provide an easy-to-use and scalable way to run batch computing workloads in the cloud. It provides a fully-managed environment for running batch jobs, and it allows you to easily schedule and manage your batch jobs without having to worry about the underlying infrastructure. With AWS Batch, you can focus on your batch computing workloads and leave the management of the compute resources to AWS.
+
+Link: https://docs.aws.amazon.com/batch/latest/userguide/Batch_GetStarted.html
 
 **_Setup_**
 1.  Create a Compute Environment: Create a Compute Environment that defines the type of compute resources (e.g., instance types, vCPUs, memory, etc.) that you want to use to run your batch job. 
@@ -87,6 +91,8 @@ After following these steps, your VPC should be able to connect to your MongoDB 
 - AWS Lambda is a compute service provided by Amazon Web Services (AWS) that allows you to run code in response to events and automatically manages the compute resources for you. 
 
 - By using AWS Lambda to automate the process of submitting batch jobs, you can create a more streamlined and efficient workflow for your data processing pipeline. Additionally, by leveraging AWS Lambda's event-driven architecture, you can create a highly scalable and responsive system that can handle a high volume of events and process them in near-real-time.
+
+- Link: https://docs.aws.amazon.com/lambda/latest/dg/getting-started.html
 
 **_Setup_**
 1. Create Lambda Function and use Boto3 to have it launch a AWS Batch
