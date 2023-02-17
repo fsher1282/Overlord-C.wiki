@@ -11,7 +11,7 @@
 *    Open the AWS Management Console for your VPC at https://console.aws.amazon.com/vpc/
 *    In the navigation pane, choose "Route Tables"
 *    Select the main route table for the VPC containing your MongoDB
-*    Choose "Edit routes"
+*    Choose "Edit Route"
 *    Choose "Add another route"
 *    In the "Destination" field, enter the CIDR block of the Atlas VPC
 *    In the "Target" field, select the peering connection that you created in step 1
