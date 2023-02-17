@@ -27,8 +27,10 @@ After following these steps, your VPC should be able to connect to your MongoDB 
 
 ## Create a trigger with MongoDB
 * Select which cluster Name, DB name, and Collection Name
-* 	Operation Type (Insertion/Update)
+* 	Operation Type (Insertion)
 * 	Select EventBridge and fill in AWS info
+
+Link: https://www.mongodb.com/docs/atlas/app-services/triggers/database-triggers/
 
 # AWS Setup
 ## Create a Batch Job
